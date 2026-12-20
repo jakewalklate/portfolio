@@ -63,7 +63,9 @@ const albums = [
   { title: 'Never mind the Bollocks, Here\'s the Sex Pistols', artist: 'Sex Pistols', cover: '/sex-pistols.png' },
   { title: 'Meteora', artist: 'Linkin Park', cover: '/cd-linkin-park-meteora_0.jpeg' },
   { title: 'NPR Music Tiny Desk Concert', artist: 'Rakim', cover: '/rakim-tinydesk.jpeg' },
-  { title: 'Lonley Souljaz', artist: 'Cult Shotta & DON!', cover: '/lonley-souljaz.jpg' }
+  { title: 'Lonley Souljaz', artist: 'Cult Shotta & DON!', cover: '/lonley-souljaz.jpg' },
+  { title: 'Stress Starving', artist: 'Boycomma', cover: '/stressstarving.jpeg'},
+  { title: 'Use me (in memory of)', artist: 'Boycomma', cover: '/useme.jpeg'}
 ].sort(() => Math.random() - 0.5);
 
 export default function WhoAmIPage() {
