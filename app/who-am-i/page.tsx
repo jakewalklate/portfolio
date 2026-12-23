@@ -67,6 +67,7 @@ const albums = [
   { title: 'Stress Starving', artist: 'Boycomma', cover: '/stressstarving.jpeg'},
   { title: 'Use me (in memory of)', artist: 'Boycomma', cover: '/useme.jpeg'},
   { title: 'Good Lies', artist: 'Overmono', cover: '/overmono-goodlies.jpg'},
+  { title: 'Swan Songs', artist: 'Hollywood Undead', cover: '/Hollywoodundeadswansongs.jpg'},
 ].sort(() => Math.random() - 0.5);
 
 export default function WhoAmIPage() {
